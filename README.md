@@ -1,4 +1,4 @@
-# GraphRec-MultiOpt
+# GraphRecSys
 
 Production-style recommendation system that combines graph retrieval, causal debiasing, multi-objective ranking, calibrated probabilities, vector search, and low-latency serving.
 
