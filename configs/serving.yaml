@@ -1,0 +1,30 @@
+faiss:
+  index_path: data/processed/faiss_index.bin
+  nprobe: 32
+  top_k_retrieve: 500
+
+model:
+  retrieval_checkpoint_path: checkpoints/lightgcn_best.pt
+  ranking_checkpoint_path: checkpoints/mmoe_best.pt
+  calibration_path: configs/calibration.json
+  user_embeddings_path: data/processed/user_embeddings.npy
+  item_embeddings_path: data/processed/item_embeddings.npy
+
+redis:
+  host: localhost
+  port: 6379
+  ttl_seconds: 3600
+  embedding_dim: 512
+  dtype: float32
+
+scoring:
+  w_engagement: 0.6
+  w_revenue: 0.4
+  lambda_diversity: 0.3
+  top_n_serve: 10
+
+server:
+  host: 0.0.0.0
+  port: 8000
+  workers: 4
+

@@ -1,0 +1,27 @@
+paths:
+  processed_dir: data/processed
+  checkpoint_dir: checkpoints
+  outputs_dir: outputs
+
+model:
+  input_dim: 1046
+  expert_dim: 256
+  num_experts: 4
+  bottom_hidden: [1024, 512]
+  tower_hidden: [128]
+
+training:
+  lr: 3.0e-4
+  weight_decay: 1.0e-5
+  batch_size: 2048
+  epochs: 5
+  early_stop_patience: 5
+  device: auto
+  loss_weights:
+    click: 1.0
+    value: 0.5
+
+calibration:
+  method: platt
+  val_fraction: 0.1
+
