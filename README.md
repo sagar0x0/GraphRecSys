@@ -1,6 +1,6 @@
 # GraphRecSys
 
-🚀 **[View Trained Models & Metrics on Hugging Face](https://huggingface.co/sagar4tech/GraphRecSys)**
+**[View Trained Models & Metrics on Hugging Face](https://huggingface.co/sagar4tech/GraphRecSys)**
 
 Production-style recommendation system that combines graph retrieval, causal debiasing, multi-objective ranking, calibrated probabilities, vector search, and low-latency serving.
 
@@ -274,7 +274,6 @@ Metrics are generated after running the full pipeline. This table is intentional
 
 ### Model Calibration & Pareto Frontier
 ![Calibration Curve](assets/calibration_curve.png)
-![Pareto Frontier](assets/pareto_curve.png)
 
 | Metric           | LightGCN + IPS   | MMoE single-task   | MMoE multi-task   |
 |:-----------------|:-----------------|:-------------------|:------------------|
