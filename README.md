@@ -1,5 +1,7 @@
 # GraphRecSys
 
+🚀 **[View Trained Models & Metrics on Hugging Face](https://huggingface.co/sagar4tech/GraphRecSys)**
+
 Production-style recommendation system that combines graph retrieval, causal debiasing, multi-objective ranking, calibrated probabilities, vector search, and low-latency serving.
 
 This project is designed as an end-to-end recommender systems portfolio piece: it starts from raw KuaiRec interaction logs, trains a debiased LightGCN retrieval model, indexes item embeddings with FAISS, ranks candidates with an MMoE multi-task model, calibrates click probabilities, and serves personalized recommendations through FastAPI with Redis-backed embedding caching.
@@ -269,6 +271,10 @@ outputs/pareto_curve.png
 ## Results
 
 Metrics are generated after running the full pipeline. This table is intentionally artifact-driven so reported numbers come from reproducible runs rather than hand-edited README values.
+
+### Model Calibration & Pareto Frontier
+![Calibration Curve](assets/calibration_curve.png)
+![Pareto Frontier](assets/pareto_curve.png)
 
 | Metric           | LightGCN + IPS   | MMoE single-task   | MMoE multi-task   |
 |:-----------------|:-----------------|:-------------------|:------------------|
