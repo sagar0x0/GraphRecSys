@@ -371,8 +371,3 @@ This repository is structured to show senior-level recommender systems judgment:
 - Add load tests for concurrent recommendation traffic.
 - [x] Add Docker Compose for API + Redis + MLflow.
 - [x] Add CI workflow for unit tests, linting, and smoke-mode pipeline execution.
-
-## Resume Summary
-
-Built an end-to-end production-style recommendation system using PyTorch, PyTorch Geometric, FAISS, Redis, FastAPI, and MLflow. Implemented LightGCN retrieval with IPS debiasing, MMoE multi-task ranking, Platt calibration, MMR diversity reranking, vector-search serving, offline A/B simulation, and Pareto frontier analysis for engagement/value trade-off optimization.
-
